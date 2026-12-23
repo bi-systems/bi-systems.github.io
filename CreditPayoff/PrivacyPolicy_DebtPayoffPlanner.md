@@ -1,57 +1,57 @@
-# Debt Payoff Planner
+# Payoff Planner Privacy Policy
 
-Thank you for choosing **Debt Payoff Planner**, developed by **Business Insights Ltd**.
-Your privacy matters to us. This Privacy Policy explains how the app handles your information.
+Last updated 23 December 2026 · Version 4.0
 
+Business Insights Ltd develops Payoff Planner. You can use the app without an account. We do not collect your plan on our servers, track you across apps or websites, sell your information or use advertising SDKs.
 
-## 1. Privacy-First Design
-Debt Payoff Planner is designed to minimize data collection.
+## 1. Your financial records
 
-- No account is required to use core features.
-- No sale of personal data.
-- No advertising SDKs are used in the app.
+Payoff Planner stores your debts, payments, repayment scenarios and optional budget on your device. Your budget can include income, living expenses, savings and a preferred buffer. The app does not access Apple Wallet or move money.
 
-## 2. Data You Enter in the App
-Information you add (for example, debts, balances, interest rates, mortgage values, and payoff plans) is stored on your device so the app can function.
+Pulse keeps readings of your progress, including balances, forecasts, your payment budget, strategy and any custom payment order. These help explain changes over time.
 
-## 3. Wallet Financial Data
-Debt Payoff Planner does not currently request or access Apple Wallet financial data.
+Tools keeps favorites, up to four recent calculations and calculations you save. These can contain copies of account details, amounts and rates. You can clear recent calculations and delete saved copies in the Tools library.
 
-## 4. Local Storage and Backups
-Your information is stored locally on your device.
+## 2. Setup, samples and upgrades
 
-- We do not maintain a user account database for your in-app records.
-- If you use iCloud or device backups, your data may be included in those backups under Apple's systems and policies.
-- If you uninstall the app, locally stored data may be removed unless restored from backup.
+As you complete setup steps or choose Save for later, the app keeps a local draft separate from your active plan. The sample plan is temporary. Exiting the sample discards changes to its financial records.
 
-## 5. Data Sharing
-We do **not** sell your personal data.
+When you upgrade, the app can import earlier card records. It retains the original inputs locally. A previous mortgage estimate stays separate from tracked debt unless you add it.
 
-We do not share your debt or mortgage inputs with advertisers.
-Data may only be shared when required by law or to protect legal rights.
+## 3. Preferences and reminders
 
-## 6. Third-Party Services
-Debt Payoff Planner is intended to run primarily on-device.
-If we add third-party integrations in the future (for example, optional sync or analytics), this Privacy Policy will be updated before or when those changes are released.
+The app uses local preferences for settings such as appearance, app lock and reminders, and to read earlier app data during migration. With your permission, it schedules local payment reminders, monthly check-ins and monthly wins notifications. These omit amounts and account names.
 
-## 7. Security
-We use reasonable safeguards for app data handling. Because data is stored on your device, we also recommend enabling device security protections such as passcode, Face ID, or Touch ID.
+## 4. App lock
 
-## 8. Children's Privacy
-Debt Payoff Planner is not intended for children under 13, and we do not knowingly collect personal information from children.
+You can enable app lock in My Profile under Privacy & security. Your device handles Face ID, Touch ID or passcode verification. The app receives the result and cannot see your biometric data or passcode.
 
-## 9. Changes to This Privacy Policy
-We may update this Privacy Policy from time to time to reflect product, legal, or operational changes.
-When we update it, we will revise the "Last Updated" date.
+With app lock enabled, the app hides your plan in the app switcher and asks for authentication when you open it or return from the background. With lock off, visible amounts may appear in the app switcher.
 
-## 10. Contact Us
-If you have questions about this Privacy Policy, contact:
+## 5. Optional Apple Intelligence
 
-**Business Insights Ltd**  
-**App Name:** Debt Payoff Planner  
-**Email:** bi-systems@live.com
+Calculations and built-in explanations work offline. If you request an additional explanation on a supported device, the app selects a general educational topic based on your question and plan. The on-device model receives no account names, amounts, dates or payment history. Generated text stays out of saved plans and shared monthly wins.
 
----
+## 6. Backups and restoration
 
-## App Store Privacy Note
-You should ensure your App Store Connect privacy answers match this policy exactly (especially around analytics, tracking, and data linked to user identity).
+You can save an encrypted plan backup to Files. Keep the passphrase safe. The app does not store it and we cannot recover it. The backup excludes unfinished setup drafts, device preferences and notification permissions. Restoring replaces the local plan after you confirm.
+
+Files can store your backup with a cloud provider you choose. Your device backups may also include app data, depending on your settings. Those providers manage their own copies.
+
+## 7. Sharing and support
+
+CSV payment histories and PDF summaries contain readable financial information. You choose whether to export a file or share a calculation or plan. The monthly wins card omits financial amounts. Review the content and destination before sharing.
+
+If you email support, Business Insights Ltd receives your email address and whatever you include. Please leave out account numbers, backup passphrases and other sensitive details.
+
+## 8. Deleting your records
+
+Choose Delete all financial data in My Profile under Privacy & security to remove local financial records, including earlier inputs and calculator history, and stop reminders. This leaves exported files, shared copies and device backups untouched. Deleting the app can remove local records. Save a backup first if you want to restore them later.
+
+## 9. Children and policy updates
+
+Payoff Planner is intended for people aged 13 and over. We do not knowingly collect personal information from children under 13. We will revise the date above when this policy changes.
+
+## 10. Contact
+
+For privacy questions, email Business Insights Ltd at bi-systems@live.com.

@@ -1,18 +1,17 @@
-# Debt Payoff Planner
+# Payoff Planner Disclaimer
 
-Debt Payoff Planner provides educational estimates and general financial planning support only.
+Payoff Planner provides educational estimates and general planning tools. It does not offer financial, investment, tax or legal advice, move money or make payments on your behalf.
 
-## Not Financial, Legal, or Tax Advice
-The app does not provide professional financial, legal, tax, or investment advice.
+## How to read estimates
 
-## Estimates and Assumptions
-All calculations are based on user-entered values and assumptions. Results may differ from real-world outcomes due to fees, compounding methods, promotional rates, penalties, payment timing, or creditor policy changes.
+Payoff dates, interest and potential savings depend on your inputs and the assumptions shown in each tool. Payment timing, compounding, fees, promotional terms and rate changes can affect actual results. Payoff Planner does not guarantee a payoff date or savings.
 
-## User Responsibility
-Before making financial decisions, verify details with your card issuer, mortgage servicer, or a licensed professional.
+The Pulse score describes your plan. It has no connection to a credit bureau score. A missing payment record does not establish that a payment was missed.
 
-## No Guarantees
-Debt Payoff Planner does not guarantee savings, payoff timelines, or financial outcomes.
+## Before acting on a result
+
+Check balances, rates, due dates and required payments against your lender’s statements. Optional Apple Intelligence explanations can contain mistakes. Consult a qualified professional if you need advice for your circumstances.
 
 ## Contact
-For questions, contact: **bi-systems@live.com**
+
+For questions about the app, email Business Insights Ltd at bi-systems@live.com.
